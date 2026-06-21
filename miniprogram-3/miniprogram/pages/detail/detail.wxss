@@ -1,0 +1,60 @@
+.container {
+  background: #fff;
+  min-height: 100vh;
+}
+
+.main-image {
+  width: 100%;
+  height: 500rpx;
+  background: #eee;
+}
+
+.info-section {
+  padding: 30rpx;
+}
+.price {
+  font-size: 44rpx;
+  color: #FF6B35;
+  font-weight: bold;
+  display: block;
+}
+.title {
+  font-size: 32rpx;
+  color: #333;
+  font-weight: bold;
+  display: block;
+  margin-top: 16rpx;
+}
+.desc {
+  font-size: 28rpx;
+  color: #666;
+  display: block;
+  margin-top: 16rpx;
+  line-height: 1.6;
+}
+.meta {
+  margin-top: 30rpx;
+  padding-top: 30rpx;
+  border-top: 2rpx solid #f0f0f0;
+}
+.meta text {
+  display: block;
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 8rpx;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: #fff;
+  border-radius: 60rpx;
+  font-size: 28rpx;
+  margin: 40rpx 30rpx;
+  padding: 24rpx;
+}
+
+.loading {
+  text-align: center;
+  padding: 100rpx 0;
+  color: #999;
+}

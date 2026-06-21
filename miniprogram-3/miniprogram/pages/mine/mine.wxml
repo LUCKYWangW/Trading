@@ -1,0 +1,31 @@
+<view class="container">
+  <!-- 头部 -->
+  <view class="header">
+    <text class="avatar">👤</text>
+    <text class="name">我的发布</text>
+  </view>
+
+  <!-- 商品列表 -->
+  <view class="goods-list">
+    <view wx:for="{{myGoods}}" wx:key="_id" class="goods-card">
+      <!-- 点击卡片跳转详情 -->
+      <view class="card-content" bindtap="goDetail" data-id="{{item._id}}">
+        <image class="goods-image" src="{{item.images[0] || ''}}" mode="aspectFill"></image>
+        <view class="goods-info">
+          <text class="goods-title">{{item.title}}</text>
+          <text class="goods-price">¥{{item.price}}</text>
+          <text class="goods-time">{{item.timeStr}}</text>
+        </view>
+      </view>
+      <!-- 删除按钮 -->
+      <view class="delete-icon" catchtap="deleteGoods" data-id="{{item._id}}">
+        <text>✕</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view wx:if="{{myGoods.length === 0}}" class="empty">
+    <text>还没有发布过商品</text>
+  </view>
+</view>

@@ -1,0 +1,20 @@
+<view class="container">
+  <view wx:if="{{loading}}" class="loading">加载中...</view>
+  <view wx:else>
+    <image class="main-image" src="{{detail.images && detail.images[0] || ''}}" mode="aspectFill"></image>
+    
+    <view class="info-section">
+      <text class="price">¥{{detail.price}}</text>
+      <text class="title">{{detail.title}}</text>
+      <text class="desc">{{detail.desc}}</text>
+      <view class="meta">
+        <text>分类：{{detail.category}}</text>
+        <text>联系方式：{{detail.contact || '未提供'}}</text>
+        <text>发布时间：{{detail.timeStr}}</text>
+      </view>
+    </view>
+
+    <!-- 如果商品是用户自己发布的，显示删除按钮 -->
+    <button wx:if="{{isMine}}" class="delete-btn" bindtap="deleteGoods">下架商品</button>
+  </view>
+</view>
